@@ -1,0 +1,358 @@
+{
+ "version": "1.0",
+ "note": "受控关系词表。与 np_core.RELATION_OF_LEMMA 保持一致；不一致时 validate_result.py 报 V007。",
+ "relations": {
+  "accounts_for": {
+   "family": "associative",
+   "causal": false
+  },
+  "accumulates_in": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "achieves": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "activates": {
+   "family": "causal",
+   "causal": true
+  },
+  "affects": {
+   "family": "causal",
+   "causal": true
+  },
+  "allows": {
+   "family": "causal",
+   "causal": true
+  },
+  "appears": {
+   "family": "reporting",
+   "causal": false
+  },
+  "arises_from": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "associates_with": {
+   "family": "associative",
+   "causal": false
+  },
+  "attenuates": {
+   "family": "causal",
+   "causal": true
+  },
+  "binds": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "causes": {
+   "family": "causal",
+   "causal": true
+  },
+  "characterizes": {
+   "family": "methodological",
+   "causal": false
+  },
+  "classifies": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "compares": {
+   "family": "methodological",
+   "causal": false
+  },
+  "comprises": {
+   "family": "taxonomic",
+   "causal": false
+  },
+  "concludes": {
+   "family": "reporting",
+   "causal": false
+  },
+  "confers": {
+   "family": "causal",
+   "causal": true
+  },
+  "confirms": {
+   "family": "reporting",
+   "causal": false
+  },
+  "contains": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "contributes_to": {
+   "family": "causal",
+   "causal": true
+  },
+  "controls": {
+   "family": "causal",
+   "causal": true
+  },
+  "converts": {
+   "family": "causal",
+   "causal": true
+  },
+  "correlates_with": {
+   "family": "associative",
+   "causal": false
+  },
+  "decreases": {
+   "family": "causal",
+   "causal": true
+  },
+  "degrades": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "delivers": {
+   "family": "causal",
+   "causal": true
+  },
+  "demonstrates": {
+   "family": "reporting",
+   "causal": false
+  },
+  "depends_on": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "detects": {
+   "family": "methodological",
+   "causal": false
+  },
+  "determines": {
+   "family": "causal",
+   "causal": true
+  },
+  "differs": {
+   "family": "associative",
+   "causal": false
+  },
+  "drives": {
+   "family": "causal",
+   "causal": true
+  },
+  "emerges": {
+   "family": "reporting",
+   "causal": false
+  },
+  "enables": {
+   "family": "causal",
+   "causal": true
+  },
+  "encodes": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "evaluates": {
+   "family": "methodological",
+   "causal": false
+  },
+  "exacerbates": {
+   "family": "causal",
+   "causal": true
+  },
+  "exceeds": {
+   "family": "associative",
+   "causal": false
+  },
+  "exhibits": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "expresses": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "fails": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "forms": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "has_property": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "identifies": {
+   "family": "methodological",
+   "causal": false
+  },
+  "improves": {
+   "family": "causal",
+   "causal": true
+  },
+  "increases": {
+   "family": "causal",
+   "causal": true
+  },
+  "indicates": {
+   "family": "reporting",
+   "causal": false
+  },
+  "induces": {
+   "family": "causal",
+   "causal": true
+  },
+  "inhibits": {
+   "family": "causal",
+   "causal": true
+  },
+  "interacts_with": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "is_a": {
+   "family": "taxonomic",
+   "causal": false
+  },
+  "knocks": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "limits": {
+   "family": "causal",
+   "causal": true
+  },
+  "localizes_to": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "measures": {
+   "family": "methodological",
+   "causal": false
+  },
+  "mediates": {
+   "family": "causal",
+   "causal": true
+  },
+  "modulates": {
+   "family": "causal",
+   "causal": true
+  },
+  "occurs_in": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "optimizes": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "outperforms": {
+   "family": "associative",
+   "causal": false
+  },
+  "predicts": {
+   "family": "associative",
+   "causal": false
+  },
+  "prepares": {
+   "family": "methodological",
+   "causal": false
+  },
+  "produces": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "promotes": {
+   "family": "causal",
+   "causal": true
+  },
+  "proposes": {
+   "family": "methodological",
+   "causal": false
+  },
+  "protects": {
+   "family": "causal",
+   "causal": true
+  },
+  "provides": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "regulates": {
+   "family": "causal",
+   "causal": true
+  },
+  "related_to": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "releases": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "remains": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "reports": {
+   "family": "reporting",
+   "causal": false
+  },
+  "requires": {
+   "family": "descriptive",
+   "causal": false
+  },
+  "restricts": {
+   "family": "causal",
+   "causal": true
+  },
+  "results_in": {
+   "family": "causal",
+   "causal": true
+  },
+  "shows": {
+   "family": "reporting",
+   "causal": false
+  },
+  "silences": {
+   "family": "causal",
+   "causal": true
+  },
+  "suggests": {
+   "family": "reporting",
+   "causal": false
+  },
+  "supports": {
+   "family": "reporting",
+   "causal": false
+  },
+  "suppresses": {
+   "family": "causal",
+   "causal": true
+  },
+  "synthesizes": {
+   "family": "methodological",
+   "causal": false
+  },
+  "targets": {
+   "family": "causal",
+   "causal": true
+  },
+  "transports": {
+   "family": "causal",
+   "causal": true
+  },
+  "treats": {
+   "family": "methodological",
+   "causal": false
+  },
+  "triggers": {
+   "family": "causal",
+   "causal": true
+  },
+  "uses": {
+   "family": "methodological",
+   "causal": false
+  },
+  "varies": {
+   "family": "associative",
+   "causal": false
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "case_id": "example-lnp-pka",
+ "materials": [
+  {"role": "paper", "path": "paper.txt", "type": "text"}
+ ],
+ "task": "把 Results 与 Discussion 拆成断言，每条给出证据片段与在原文中的位置。",
+ "questions": ["What governs endosomal escape?"],
+ "output_contract": ["case_id", "run_status", "source", "nanopublications", "uncertainties"]
+}

@@ -1,0 +1,13 @@
+# 2. Results
+
+LNP-mediated delivery of mRNA was evaluated in primary hepatocytes. Formulations containing ionizable lipid A showed 3.2-fold higher transfection efficiency than the benchmark formulation at 24 h. Although the two formulations had similar particle sizes, the apparent pKa of lipid A was 6.4, which is closer to the endosomal pH optimum.
+
+## 2.1 Serum stability
+
+Serum incubation reduced transfection efficiency by 40% after 6 h, suggesting that the PEG shell desorbs in the presence of serum proteins. These findings may explain the limited activity observed in vivo.
+
+Biodistribution analysis showed that 62% of the injected dose accumulated in the liver and only 4% reached the spleen.
+
+# 3. Discussion
+
+The results demonstrate that the apparent pKa of the ionizable lipid governs endosomal escape. Thus, pKa should be tuned between 6.2 and 6.5 to maximize delivery. This conclusion is consistent with previously reported structure-activity relationships [12,13].

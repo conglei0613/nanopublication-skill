@@ -1,0 +1,361 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "nanopublication-skill/result/v1",
+ "title": "nanopublication result",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "case_id",
+  "run_status",
+  "source",
+  "nanopublications",
+  "statistics",
+  "quality_report",
+  "uncertainties",
+  "change_log"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "case_id": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "run_status": {
+   "enum": [
+    "success",
+    "partial",
+    "cannot_determine"
+   ]
+  },
+  "status_reasons": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "source": {
+   "type": "object",
+   "required": [
+    "version",
+    "source_sha256"
+   ],
+   "properties": {
+    "paper": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "authors": {
+     "type": "array"
+    },
+    "year": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "venue": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "doi": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "version": {
+     "type": "string"
+    },
+    "source_sha256": {
+     "type": "string"
+    },
+    "retrieved_at": {
+     "type": "string"
+    },
+    "retrieval_method": {
+     "type": "string"
+    }
+   }
+  },
+  "source_text": {
+   "type": "object",
+   "required": [
+    "file",
+    "sha256",
+    "units"
+   ],
+   "properties": {
+    "file": {
+     "const": "source.txt"
+    },
+    "sha256": {
+     "type": "string"
+    },
+    "chars": {
+     "type": "integer"
+    },
+    "units": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "unit_id",
+       "page",
+       "block_ids",
+       "start",
+       "end"
+      ]
+     }
+    }
+   }
+  },
+  "nanopublications": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "nanopub_id",
+     "assertion_id",
+     "assertion",
+     "evidence",
+     "provenance",
+     "quality"
+    ],
+    "properties": {
+     "nanopub_id": {
+      "type": "string",
+      "pattern": "^np-[0-9a-f]{16}$"
+     },
+     "assertion_id": {
+      "type": "string",
+      "pattern": "^a-[0-9]{4}$"
+     },
+     "assertion": {
+      "type": "object",
+      "required": [
+       "text",
+       "subject",
+       "relation",
+       "object",
+       "certainty",
+       "claim_type"
+      ],
+      "properties": {
+       "text": {
+        "type": "string",
+        "minLength": 18
+       },
+       "subject": {
+        "type": "object",
+        "required": [
+         "label",
+         "head",
+         "type"
+        ]
+       },
+       "relation": {
+        "type": "object",
+        "required": [
+         "id",
+         "surface",
+         "family",
+         "polarity"
+        ]
+       },
+       "object": {
+        "type": "object",
+        "required": [
+         "label",
+         "head",
+         "type"
+        ]
+       },
+       "conditions": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "quantities": {
+        "type": "array"
+       },
+       "certainty": {
+        "type": "object",
+        "required": [
+         "level"
+        ],
+        "properties": {
+         "level": {
+          "enum": [
+           "asserted",
+           "suggested",
+           "hypothesized"
+          ]
+         }
+        }
+       },
+       "claim_type": {
+        "enum": [
+         "causal",
+         "associative",
+         "comparative",
+         "methodological",
+         "definitional",
+         "empirical_quantitative",
+         "descriptive"
+        ]
+       },
+       "citations": {
+        "type": "array"
+       },
+       "verb_verified": {
+        "type": "boolean"
+       }
+      }
+     },
+     "evidence": {
+      "type": "object",
+      "required": [
+       "kind",
+       "quote",
+       "support",
+       "locator",
+       "sufficiency"
+      ],
+      "properties": {
+       "kind": {
+        "enum": [
+         "text",
+         "caption",
+         "table"
+        ]
+       },
+       "quote": {
+        "type": "string",
+        "minLength": 18
+       },
+       "support": {
+        "enum": [
+         "direct",
+         "indirect"
+        ]
+       },
+       "locator": {
+        "type": "object",
+        "required": [
+         "page",
+         "block_id",
+         "char_start",
+         "char_end"
+        ],
+        "properties": {
+         "page": {
+          "type": "integer"
+         },
+         "block_id": {
+          "type": "string",
+          "pattern": "^p[0-9]+b[0-9]+$"
+         },
+         "bbox": {
+          "type": [
+           "array",
+           "null"
+          ]
+         },
+         "section": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "char_start": {
+          "type": "integer"
+         },
+         "char_end": {
+          "type": "integer"
+         }
+        }
+       },
+       "sufficiency": {
+        "type": "object",
+        "required": [
+         "score"
+        ],
+        "properties": {
+         "score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+         }
+        }
+       },
+       "antecedent": {
+        "type": [
+         "object",
+         "null"
+        ]
+       },
+       "cross_refs": {
+        "type": "array"
+       }
+      }
+     },
+     "provenance": {
+      "type": "object",
+      "required": [
+       "version",
+       "source_sha256",
+       "page",
+       "locator_uri"
+      ]
+     },
+     "quality": {
+      "type": "object",
+      "required": [
+       "issues",
+       "needs_review"
+      ]
+     }
+    }
+   }
+  },
+  "answers": {
+   "type": "array"
+  },
+  "quality_report": {
+   "type": "object",
+   "required": [
+    "issues_by_rule",
+    "review_queue"
+   ]
+  },
+  "uncertainties": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "scope",
+     "issue",
+     "action"
+    ]
+   }
+  },
+  "fragments": {
+   "type": "array"
+  },
+  "change_log": {
+   "type": "array"
+  },
+  "contract_gaps": {
+   "type": "array"
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "version": "1.0",
+ "note": "规则与 np_core.RULES 一致；改规则时两处同步，validate_result 的 V010 会检查 review_queue 一致性。",
+ "rules": [
+  {
+   "id": "NP001",
+   "name": "claim_overpacked",
+   "severity": "P1",
+   "meaning": "单条断言仍含两个以上谓词，应继续拆分",
+   "reproducible_when": "见 references/evidence-binding.md 与 np_core.qc_claim"
+  },
+  {
+   "id": "NP002",
+   "name": "subject_unresolved",
+   "severity": "P1",
+   "meaning": "主体为代词且无同单元先行词，无法确定断言指向",
+   "reproducible_when": "见 references/evidence-binding.md 与 np_core.qc_claim"
+  },
+  {
+   "id": "NP003",
+   "name": "subject_generic",
+   "severity": "P2",
+   "meaning": "主体为泛指名词（this/studies/results），指代对象需回填",
+   "reproducible_when": "见 references/evidence-binding.md 与 np_core.qc_claim"
+  },
+  {
+   "id": "NP004",
+   "name": "claim_too_broad",
+   "severity": "P2",
+   "meaning": "因果或定量断言缺少条件限定，或使用绝对量词，覆盖面过宽",
+   "reproducible_when": "见 references/evidence-binding.md 与 np_core.qc_claim"
+  },
+  {
+   "id": "NP005",
+   "name": "evidence_insufficient",
+   "severity": "P1",
+   "meaning": "证据片段不足以支撑断言（缺少主体/宾语/数值）",
+   "reproducible_when": "见 references/evidence-binding.md 与 np_core.qc_claim"
+  },
+  {
+   "id": "NP006",
+   "name": "numeric_unsupported",
+   "severity": "P2",
+   "meaning": "断言数值未出现在证据片段中",
+   "reproducible_when": "见 references/evidence-binding.md 与 np_core.qc_claim"
+  },
+  {
+   "id": "NP007",
+   "name": "numeric_conflict",
+   "severity": "P2",
+   "meaning": "同一主体同一量纲在不同位置出现不同数值，需人工裁定",
+   "reproducible_when": "见 references/evidence-binding.md 与 np_core.qc_claim"
+  },
+  {
+   "id": "NP008",
+   "name": "relation_overclaim",
+   "severity": "P1",
+   "meaning": "证据为相关性/推测性表述，关系被写成因果或确定性断言",
+   "reproducible_when": "见 references/evidence-binding.md 与 np_core.qc_claim"
+  },
+  {
+   "id": "NP009",
+   "name": "provenance_missing",
+   "severity": "P2",
+   "meaning": "来源元数据缺失（DOI/年份/期刊），无法回溯",
+   "reproducible_when": "见 references/evidence-binding.md 与 np_core.qc_claim"
+  },
+  {
+   "id": "NP010",
+   "name": "citation_only_support",
+   "severity": "P2",
+   "meaning": "断言仅由引用支撑，本文未提供直接证据",
+   "reproducible_when": "见 references/evidence-binding.md 与 np_core.qc_claim"
+  },
+  {
+   "id": "NP011",
+   "name": "cross_ref_evidence",
+   "severity": "P3",
+   "meaning": "断言引用了图表编号，证据位于图表而非正文",
+   "reproducible_when": "见 references/evidence-binding.md 与 np_core.qc_claim"
+  },
+  {
+   "id": "NP012",
+   "name": "duplicate_claim",
+   "severity": "P3",
+   "meaning": "与已有断言重复，已合并",
+   "reproducible_when": "见 references/evidence-binding.md 与 np_core.qc_claim"
+  },
+  {
+   "id": "NP013",
+   "name": "predicate_unverified",
+   "severity": "P2",
+   "meaning": "谓词不在受控词表中，关系类型为待核的 related_to",
+   "reproducible_when": "见 references/evidence-binding.md 与 np_core.qc_claim"
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "_note": "示意输出：由 assets/examples/paper.txt 实际运行得到，只保留 3 条断言用于展示字段结构；不是任何正式测试案例的结果。",
+ "schema_version": "1.0",
+ "case_id": "example-lnp-pka",
+ "run_status": "success",
+ "status_reasons": [],
+ "source": {
+  "paper": "# 2. Results",
+  "authors": [],
+  "year": null,
+  "venue": null,
+  "doi": null,
+  "version": "file-sha256:92a6f15bc1cdcd02/parser:column-band-v1/core:nanopub-core-v1",
+  "source_sha256": "92a6f15bc1cdcd02",
+  "retrieved_at": "2026-12-08T07:58:14Z",
+  "retrieval_method": "local file parse (PyMuPDF layout model), no network fetch"
+ },
+ "statistics": {
+  "units": 4,
+  "chars": 926,
+  "claims": 8,
+  "merged_duplicates": 0,
+  "evidence_direct": 8,
+  "evidence_indirect": 0,
+  "flagged_p1": 1,
+  "fragments": 1,
+  "answers": 1
+ },
+ "nanopublications": [
+  {
+   "assertion_id": "a-0002",
+   "assertion": {
+    "text": "Formulations containing ionizable lipid A showed 3.2-fold higher transfection efficiency than the benchmark formulation at 24 h.",
+    "subject": {
+     "label": "Formulations containing ionizable lipid A",
+     "surface": "Formulations containing ionizable lipid A",
+     "head": "lipid",
+     "type": "material"
+    },
+    "relation": {
+     "id": "shows",
+     "surface": "showed",
+     "verified": true,
+     "family": "reporting",
+     "polarity": "positive"
+    },
+    "object": {
+     "label": "3.2-fold higher transfection efficiency than the benchmark formulation at 24 h",
+     "surface": "3.2-fold higher transfection efficiency than the benchmark formulation at 24 h",
+     "head": "24",
+     "type": "process"
+    },
+    "agent": null,
+    "passive_voice": false,
+    "conditions": [
+     "at 24 h"
+    ],
+    "quantities": [
+     {
+      "raw": "3.2-fold",
+      "unit": "fold",
+      "value": 3.2
+     },
+     {
+      "raw": "24 h",
+      "unit": "h",
+      "value": 24.0
+     }
+    ],
+    "certainty": {
+     "level": "asserted",
+     "cues": []
+    },
+    "negated": false,
+    "claim_type": "comparative",
+    "discourse_markers": [],
+    "citations": [],
+    "verb_verified": true
+   },
+   "evidence": {
+    "kind": "text",
+    "quote": "Formulations containing ionizable lipid A showed 3.2-fold higher transfection efficiency than the benchmark formulation at 24 h.",
+    "support": "direct",
+    "locator": {
+     "page": 1,
+     "block_id": "p1b1",
+     "block_ids": [
+      "p1b1"
+     ],
+     "bbox": null,
+     "section": null,
+     "unit_id": "u0",
+     "char_start": 68,
+     "char_end": 196
+    },
+    "sufficiency": {
+     "covers_subject": true,
+     "covers_object": true,
+     "covers_quantity": true,
+     "enough_content": true,
+     "score": 1.0
+    },
+    "antecedent": null
+   },
+   "provenance": {
+    "paper": "# 2. Results",
+    "authors": [],
+    "year": null,
+    "venue": null,
+    "doi": null,
+    "version": "file-sha256:92a6f15bc1cdcd02/parser:column-band-v1/core:nanopub-core-v1",
+    "source_sha256": "92a6f15bc1cdcd02",
+    "page": 1,
+    "section": null,
+    "retrieved_at": "2026-12-08T07:58:14Z",
+    "locator_uri": "paper://92a6f15bc1cdcd02#page=1&block=p1b1&chars=68-196"
+   },
+   "quality": {
+    "issues": [
+     {
+      "rule_id": "NP009",
+      "name": "provenance_missing",
+      "severity": "P2",
+      "message": "来源元数据缺失（DOI/年份/期刊），无法回溯",
+      "detail": "缺失字段 ['doi', 'year', 'venue']",
+      "evidence": {
+       "missing": [
+        "doi",
+        "year",
+        "venue"
+       ]
+      },
+      "action": "回原文复核该条断言后决定修正或降级"
+     }
+    ],
+    "needs_review": false
+   },
+   "nanopub_id": "np-7ee74d2861aa5016"
+  },
+  {
+   "assertion_id": "a-0003",
+   "assertion": {
+    "text": "Serum incubation reduced transfection efficiency by 40% after 6 h, suggesting that the PEG shell desorbs in the presence of serum proteins.",
+    "subject": {
+     "label": "Serum incubation",
+     "surface": "Serum incubation",
+     "head": "incubation",
+     "type": "concept"
+    },
+    "relation": {
+     "id": "decreases",
+     "surface": "reduced",
+     "verified": true,
+     "family": "change",
+     "polarity": "positive"
+    },
+    "object": {
+     "label": "transfection efficiency by 40% after 6 h, suggesting that the PEG shell desorbs in the presence of serum proteins",
+     "surface": "transfection efficiency by 40% after 6 h, suggesting that the PEG shell desorbs in the presence of serum proteins",
+     "head": "proteins",
+     "type": "material"
+    },
+    "agent": null,
+    "passive_voice": false,
+    "conditions": [
+     "after 6 h"
+    ],
+    "quantities": [
+     {
+      "raw": "40%",
+      "unit": "%",
+      "value": 40.0
+     },
+     {
+      "raw": "6 h",
+      "unit": "h",
+      "value": 6.0
+     }
+    ],
+    "certainty": {
+     "level": "suggested",
+     "cues": [
+      "suggesting"
+     ]
+    },
+    "negated": false,
+    "claim_type": "causal",
+    "discourse_markers": [],
+    "citations": [],
+    "verb_verified": true
+   },
+   "evidence": {
+    "kind": "text",
+    "quote": "Serum incubation reduced transfection efficiency by 40% after 6 h, suggesting that the PEG shell desorbs in the presence of serum proteins.",
+    "support": "direct",
+    "locator": {
+     "page": 1,
+     "block_id": "p1b3",
+     "block_ids": [
+      "p1b3"
+     ],
+     "bbox": null,
+     "section": null,
+     "unit_id": "u1",
+     "char_start": 338,
+     "char_end": 477
+    },
+    "sufficiency": {
+     "covers_subject": true,
+     "covers_object": true,
+     "covers_quantity": true,
+     "enough_content": true,
+     "score": 1.0
+    },
+    "antecedent": null
+   },
+   "provenance": {
+    "paper": "# 2. Results",
+    "authors": [],
+    "year": null,
+    "venue": null,
+    "doi": null,
+    "version": "file-sha256:92a6f15bc1cdcd02/parser:column-band-v1/core:nanopub-core-v1",
+    "source_sha256": "92a6f15bc1cdcd02",
+    "page": 1,
+    "section": null,
+    "retrieved_at": "2026-12-08T07:58:14Z",
+    "locator_uri": "paper://92a6f15bc1cdcd02#page=1&block=p1b3&chars=338-477"
+   },
+   "quality": {
+    "issues": [
+     {
+      "rule_id": "NP009",
+      "name": "provenance_missing",
+      "severity": "P2",
+      "message": "来源元数据缺失（DOI/年份/期刊），无法回溯",
+      "detail": "缺失字段 ['doi', 'year', 'venue']",
+      "evidence": {
+       "missing": [
+        "doi",
+        "year",
+        "venue"
+       ]
+      },
+      "action": "回原文复核该条断言后决定修正或降级"
+     }
+    ],
+    "needs_review": false
+   },
+   "nanopub_id": "np-af91074f9e52408c"
+  },
+  {
+   "assertion_id": "a-0005",
+   "assertion": {
+    "text": "Biodistribution analysis showed that 62% of the injected dose accumulated in the liver and only 4% reached the spleen.",
+    "subject": {
+     "label": "Biodistribution analysis",
+     "surface": "Biodistribution analysis",
+     "head": "analysis",
+     "type": "process"
+    },
+    "relation": {
+     "id": "shows",
+     "surface": "showed",
+     "verified": true,
+     "family": "reporting",
+     "polarity": "positive"
+    },
+    "object": {
+     "label": "that 62% of the injected dose accumulated in the liver and only 4% reached the spleen",
+     "surface": "that 62% of the injected dose accumulated in the liver and only 4% reached the spleen",
+     "head": "spleen",
+     "type": "measure"
+    },
+    "agent": null,
+    "passive_voice": false,
+    "conditions": [],
+    "quantities": [
+     {
+      "raw": "62%",
+      "unit": "%",
+      "value": 62.0
+     },
+     {
+      "raw": "4%",
+      "unit": "%",
+      "value": 4.0
+     }
+    ],
+    "certainty": {
+     "level": "asserted",
+     "cues": []
+    },
+    "negated": false,
+    "claim_type": "empirical_quantitative",
+    "discourse_markers": [],
+    "citations": [],
+    "verb_verified": true
+   },
+   "evidence": {
+    "kind": "text",
+    "quote": "Biodistribution analysis showed that 62% of the injected dose accumulated in the liver and only 4% reached the spleen.",
+    "support": "direct",
+    "locator": {
+     "page": 1,
+     "block_id": "p1b4",
+     "block_ids": [
+      "p1b4"
+     ],
+     "bbox": null,
+     "section": null,
+     "unit_id": "u2",
+     "char_start": 545,
+     "char_end": 663
+    },
+    "sufficiency": {
+     "covers_subject": true,
+     "covers_object": true,
+     "covers_quantity": true,
+     "enough_content": true,
+     "score": 1.0
+    },
+    "antecedent": null
+   },
+   "provenance": {
+    "paper": "# 2. Results",
+    "authors": [],
+    "year": null,
+    "venue": null,
+    "doi": null,
+    "version": "file-sha256:92a6f15bc1cdcd02/parser:column-band-v1/core:nanopub-core-v1",
+    "source_sha256": "92a6f15bc1cdcd02",
+    "page": 1,
+    "section": null,
+    "retrieved_at": "2026-12-08T07:58:14Z",
+    "locator_uri": "paper://92a6f15bc1cdcd02#page=1&block=p1b4&chars=545-663"
+   },
+   "quality": {
+    "issues": [
+     {
+      "rule_id": "NP001",
+      "name": "claim_overpacked",
+      "severity": "P1",
+      "message": "单条断言仍含两个以上谓词，应继续拆分",
+      "detail": "宾语部分含第二个谓词：only 4% reached the spleen",
+      "evidence": {
+       "object_tail": "only 4% reached the spleen"
+      },
+      "action": "回原文复核该条断言后决定修正或降级"
+     },
+     {
+      "rule_id": "NP009",
+      "name": "provenance_missing",
+      "severity": "P2",
+      "message": "来源元数据缺失（DOI/年份/期刊），无法回溯",
+      "detail": "缺失字段 ['doi', 'year', 'venue']",
+      "evidence": {
+       "missing": [
+        "doi",
+        "year",
+        "venue"
+       ]
+      },
+      "action": "回原文复核该条断言后决定修正或降级"
+     }
+    ],
+    "needs_review": true
+   },
+   "nanopub_id": "np-9bdd46deceb790c1"
+  }
+ ],
+ "answers": [
+  {
+   "question": "What governs endosomal escape?",
+   "status": "answered",
+   "answer": "The results demonstrate that the apparent pKa of the ionizable lipid governs endosomal escape.",
+   "assertion_ids": [
+    "a-0006"
+   ],
+   "evidence": [
+    {
+     "assertion_id": "a-0006",
+     "quote": "The results demonstrate that the apparent pKa of the ionizable lipid governs endosomal escape.",
+     "locator": {
+      "page": 1,
+      "block_id": "p1b6",
+      "block_ids": [
+       "p1b6"
+      ],
+      "bbox": null,
+      "section": null,
+      "unit_id": "u3",
+      "char_start": 665,
+      "char_end": 759
+     }
+    }
+   ],
+   "confidence": 1.0
+  }
+ ],
+ "quality_report": {
+  "rules": {
+   "NP001": {
+    "name": "claim_overpacked",
+    "severity": "P1",
+    "meaning": "单条断言仍含两个以上谓词，应继续拆分"
+   },
+   "NP002": {
+    "name": "subject_unresolved",
+    "severity": "P1",
+    "meaning": "主体为代词且无同单元先行词，无法确定断言指向"
+   },
+   "NP003": {
+    "name": "subject_generic",
+    "severity": "P2",
+    "meaning": "主体为泛指名词（this/studies/results），指代对象需回填"
+   },
+   "NP004": {
+    "name": "claim_too_broad",
+    "severity": "P2",
+    "meaning": "因果或定量断言缺少条件限定，或使用绝对量词，覆盖面过宽"
+   },
+   "NP005": {
+    "name": "evidence_insufficient",
+    "severity": "P1",
+    "meaning": "证据片段不足以支撑断言（缺少主体/宾语/数值）"
+   },
+   "NP006": {
+    "name": "numeric_unsupported",
+    "severity": "P2",
+    "meaning": "断言数值未出现在证据片段中"
+   },
+   "NP007": {
+    "name": "numeric_conflict",
+    "severity": "P2",
+    "meaning": "同一主体同一量纲在不同位置出现不同数值，需人工裁定"
+   },
+   "NP008": {
+    "name": "relation_overclaim",
+    "severity": "P1",
+    "meaning": "证据为相关性/推测性表述，关系被写成因果或确定性断言"
+   },
+   "NP009": {
+    "name": "provenance_missing",
+    "severity": "P2",
+    "meaning": "来源元数据缺失（DOI/年份/期刊），无法回溯"
+   },
+   "NP010": {
+    "name": "citation_only_support",
+    "severity": "P2",
+    "meaning": "断言仅由引用支撑，本文未提供直接证据"
+   },
+   "NP011": {
+    "name": "cross_ref_evidence",
+    "severity": "P3",
+    "meaning": "断言引用了图表编号，证据位于图表而非正文"
+   },
+   "NP012": {
+    "name": "duplicate_claim",
+    "severity": "P3",
+    "meaning": "与已有断言重复，已合并"
+   },
+   "NP013": {
+    "name": "predicate_unverified",
+    "severity": "P2",
+    "meaning": "谓词不在受控词表中，关系类型为待核的 related_to"
+   }
+  },
+  "issues_by_rule": {
+   "NP009": 8,
+   "NP001": 1,
+   "NP003": 1,
+   "NP010": 1
+  },
+  "review_queue": [
+   "a-0005"
+  ]
+ },
+ "uncertainties": [
+  {
+   "scope": "document",
+   "issue": "1 个片段没有可判定的谓词，未拆成断言",
+   "action": "已在 assertions.md 的“未能拆成断言的片段”中列出原文，供人工判断"
+  },
+  {
+   "scope": "provenance",
+   "issue": "来源字段未从 PDF 中识别：['doi', 'year', 'venue']",
+   "action": "断言仍可用页码与块号回溯；如需完整元数据请人工补录 DOI"
+  }
+ ],
+ "change_log": [
+  {
+   "step": "parse_layout",
+   "action": "文字层版面还原",
+   "result": "success",
+   "units": 4
+  },
+  {
+   "step": "build_source",
+   "action": "生成可定位的规范文本",
+   "chars": 926,
+   "sha256": "7ec06ad893c598ef"
+  },
+  {
+   "step": "extract_claims",
+   "action": "句→分句→断言",
+   "claims": 8,
+   "fragments": 1
+  },
+  {
+   "step": "bind_evidence",
+   "action": "逐条绑定最小证据片段",
+   "direct": 8,
+   "indirect": 0
+  },
+  {
+   "step": "quality_check",
+   "action": "按规则判定",
+   "issues": {
+    "NP009": 8,
+    "NP001": 1,
+    "NP003": 1,
+    "NP010": 1
+   }
+  },
+  {
+   "step": "dedupe",
+   "action": "按主体+关系+宾语去重",
+   "merged": 0
+  }
+ ]
+}
