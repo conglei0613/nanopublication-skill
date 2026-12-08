@@ -1,1 +1,2 @@
 https://github.com/conglei0613/nanopublication-skill
+SKILL.md

@@ -1,5 +1,16 @@
 # 论文断言拆解与证据绑定（Nanopublication）
 
+## GitHub 公开链接
+
+| 项 | 链接 |
+|---|---|
+| 作品仓库（公开，无需登录） | <https://github.com/conglei0613/nanopublication-skill> |
+| 作品入口 `SKILL.md` | <https://github.com/conglei0613/nanopublication-skill/blob/main/SKILL.md> |
+| 脚本目录 | <https://github.com/conglei0613/nanopublication-skill/tree/main/scripts> |
+| 最小调用示例 | <https://github.com/conglei0613/nanopublication-skill/tree/main/assets/examples> |
+
+仓库根目录即本 Skill 目录，默认分支 `main`；`GITHUB_URL.txt` 第一行是仓库地址，第二行是作品入口的相对路径。
+
 ## 好任务
 
 纳米出版要解决的真问题不是"把论文摘要化"，而是**结论与证据脱钩**：一段话里塞了三四个判断，读者无法逐条判断真假，程序更无法逐条核验。一旦断言、证据、来源三者分离，检索系统只能拿到一段没有出处的文字，谁也不敢引用。
@@ -109,7 +120,7 @@ references/decomposition-rules.md  拆解判据与失效模式
 references/evidence-binding.md  证据最小充分性与质控判据
 references/usage.md           调用、契约适配、预算、复用
 references/troubleshooting.md 异常与降级
-examples/case.json            最小案例
-examples/paper.txt            最小案例材料
-examples/expected-output.json 示意输出（已标注为示例）
+assets/examples/case.json     最小案例
+assets/examples/paper.txt     最小案例材料
+assets/examples/expected-output.json 示意输出（已标注为示例）
 ```
